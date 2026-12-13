@@ -708,4 +708,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/o064/LeetCode-Problems/tree/master/0239-sliding-window-maximum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omar-shahieen/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omar-shahieen/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
