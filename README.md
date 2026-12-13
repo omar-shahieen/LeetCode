@@ -512,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/o064/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/omar-shahieen/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/o064/LeetCode-Problems/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/omar-shahieen/LeetCode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/o064/LeetCode-Problems/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/o064/LeetCode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/omar-shahieen/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
@@ -586,6 +587,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/o064/LeetCode-Problems/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/o064/LeetCode-Problems/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/o064/LeetCode-Problems/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/omar-shahieen/LeetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/o064/LeetCode-Problems/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/o064/LeetCode-Problems/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/o064/LeetCode-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -628,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/omar-shahieen/LeetCode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/o064/LeetCode-Problems/tree/master/0139-word-break) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/o064/LeetCode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 ## Trie
