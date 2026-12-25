@@ -13,31 +13,32 @@ class Solution:
 
             return row, col
 
-        queue = deque([1])
+        queue= deque([1])
         visited = set([1])
-        moves = 0
+
+        moves = 0 
+
         while queue:
+
             size = len(queue)
 
             for _ in range(size):
                 curr = queue.popleft()
-
                 if curr == n * n:
                     return moves
-
-                for dice in range(1, 7):
+                    
+                for dice in range(1,7):
                     next_square = curr + dice
-
-                    if next_square > n * n:
+                    if next_square > n * n : 
                         break
 
-                    # Apply snake or ladder here
                     i,j = get_coordinates(next_square)
-                    if board[i][j] != -1 :
-                        next_square = board[i][j]
+
+                    if board[i][j] != -1:
+                        next_square = board[i][j]  
 
 
-                    if next_square not in visited:
+                    if next_square not in visited: 
                         visited.add(next_square)
                         queue.append(next_square)
 
